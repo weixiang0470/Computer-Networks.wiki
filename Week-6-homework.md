@@ -17,10 +17,10 @@ java -jar stegsolve.jar
 ### **Step 3**
 * You will see the application like this:
 
-![stegsolve](../Images/output1.PNG)
+![stegsolve](Images/output1.PNG)
 
 _Now you can put your picture and try it out!!!_
-![outputans](../Images/output2.PNG)
+![outputans](Images/output2.PNG)
 
 ## **a.zip**
 ### _**Method 1 On Ubuntu**_
@@ -33,7 +33,7 @@ apt install fcrackzip
 ```
 fcrackzip --help
 ```
-![fcrackzip_help](../Images/azip2.PNG)
+![fcrackzip_help](Images/azip2.PNG)
 ### **Step 2**
 * Go to the directory that contain the target zip file and crack it
 ```
@@ -41,7 +41,7 @@ fcrackzip -b -u -v -l 4 a.zip
 ```
 _Then we get the password~_
 
-![azipans](../Images/azip1.PNG)
+![azipans](Images/azip1.PNG)
 
 ### _**Method 2 On Windows**_
 ### **Step 1**
@@ -60,4 +60,4 @@ John.exe crack/a.zip crack/key.txt
 ```
 _Now be patient to get the password_
 
-![azipand](../Images/2azip2.PNG)
+![azipand](Images/2azip2.PNG)
