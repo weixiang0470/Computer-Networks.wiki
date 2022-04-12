@@ -25,3 +25,19 @@
 ### **DNS Server**
 * Used to parsing ip address and domain name
     - If don't have then only can connect using ip address, if got can use domain name to connect
+
+
+### **Virtual IP**
+* Used to test is TCP/IP working normally
+* 127.0.0.1 is a loopback interface of virtual ip
+
+### **Physical NIC**
+* Can configure more than one ip address
+    - To access different service (a is not vip, b is vip, bandwidth provide differently)
+* 1 ip address also can be shared by many NIC, called "bounding"
+    - Performance, 1 NIC is 100mb/s if combined 4 NIC will have 400mb/s
+    - Load balance, 4 NIC can take turns to do the work
+    - Fault tolerance, if 1 of the NIC paralyzed, still got others to cover
+
+### **FTP**
+* No encryption, if lost connection when trasnfering file, can continue to transfer from where you stop when connection back.

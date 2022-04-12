@@ -10,9 +10,11 @@
 ### **Client/Server model**
 * Client ask for service and Server provide service
 * Easy to manage the network but higher cost
+* Centralized control system
 ### **Peer to Peer model**
 * Every node can be come client or server
 * lower cost but more complicate to manage the network
+* Decentralized control system
 
 ![DN_details](Images/note1.1.jpg)
 ## **IP address & Domain name**
