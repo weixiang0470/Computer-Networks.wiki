@@ -72,14 +72,6 @@
     - Mobile network companies
     - LTE_A(4G) -- LTE_Advanced
 
-## **Transmission type**
-### **Simplex**
-* Only one direction(1 way) transmission, ex: broadcast, television, radio, etc...
-### **Half-duplex**
-* Two direction(both way) transmission, but only 1 direction at the same time, ex: walkie talkie
-### **Full-duplex**
-* Two direction transmission and can 2 direction at the same time, ex: phone call
-
 ## **Topology**
 * Connection styles of network nodes
 ### **Star Network**
