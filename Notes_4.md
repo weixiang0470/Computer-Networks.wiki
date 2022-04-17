@@ -104,5 +104,5 @@ _Digitize usually do before transmission, can do something on signal, like: encr
 ### **Message Switching**
 * Similar to packet switching but using the method "Store and Forward" on every intermediate switching node
     - When receive, store the message(combine all the small packets into message) and then send message in packets form(divide message into smaller packet and send)
-    - ex: email
+![EX_of_Message_switching](Images/Note4.1.png)
 
