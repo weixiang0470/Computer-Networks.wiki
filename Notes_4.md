@@ -50,17 +50,59 @@ _Digitize usually do before transmission, can do something on signal, like: encr
 * NRZ-L
     - 1 : +V 
     - 0 : -V
+    - Low cost, only using +V and -V only, ex: RS-232(early generation cable).
 * NRZ-I
     - 1 : Invert the V 
     - 0 : maintain the V
+    - Differential encoding, ex: FDDI(early optical fiber)
 * Manchester 
-    - self-clocking, faster and less error
     - 1 : +V to -V 
     - 0 : -V to +V
+    - self-clocking, faster, less error and no need synchronization, early generation Ethernet(10mb/s)
 * Differential Manchester
     - 1 : Invert |(+V to -V) to (-V to +V)| or |(-V to +V) to (+V to -V)|
     - 0 : Maintain (+V to -V) or (-V to +V)
+    - Token-ring, self-clocking
 * MLT-3
     - Step: +V --> 0 --> -V --> 0 --> +V
     - 1 : Move 1 step
     - 0 : Maintain
+    - 100BaseTx ethernet
+        - (100 : Base : Tx) ==> (Speed is 100Mbps : Modulation statuts(Base is not, broad is  have) : Material or Distance)
+* 4B/5B 
+    - 4 bit transfer to 5 bit, to prevent continuously of '0' signal to make the transmission progress faster
+    - 100BaseFx
+    - 8B/10B, 8B6T
+### **Analog process**
+* By Modem, 
+    - modem : modulation and demodulation
+
+## **Multiplexing**
+### **FDM**
+* Frequency Division Multiplexing
+* Divide channel into smaller channel to different users
+    - Using different frequency of carrier to modulate different signals and use the same channel to send all the signal.
+    - They won't affect each others is because they're using different range of frequency
+### **TDM**
+* Time Division Multiplexing
+* Divide time-axis of channel into slots(time slots), seperate to different users, the user can use all resource when is his time
+### **CDM**
+* Code Division Multiplexing
+* Use different encoding style so they won't affect each other
+    - Using the same frequency but won't affect each other cause they're using different coding
+    - See others signal as noise
+
+## **Telephony**
+### **Circuit Switching**
+* The line will 100% be yours
+    - During communication others node cannot communicate with both sender or receiver.
+    - ex: Even you're not using but still need to pay
+### **Packet Switching**
+* Divide data(to deliver) into smaller packets and add(mark) the control command(destination address) on it to deliver packets to the right user.
+* When destination station receive all packet and it will recombined all the packet into original data.
+* Can be used by many users, effectively increase usage, but if too many users will occure some errors(packet lost)
+### **Message Switching**
+* Similar to packet switching but using the method "Store and Forward" on every intermediate switching node
+    - When receive, store the message(combine all the small packets into message) and then send message in packets form(divide message into smaller packet and send)
+    - ex: email
+
