@@ -80,12 +80,12 @@ _Digitize usually do before transmission, can do something on signal, like: encr
 ## **Multiplexing**
 ### **FDM**
 * Frequency Division Multiplexing
-* Divide channel into smaller channel to different users
+* Divide tunnel into smaller tunnel to different users
     - Using different frequency of carrier to modulate different signals and use the same channel to send all the signal.
     - They won't affect each others is because they're using different range of frequency
 ### **TDM**
 * Time Division Multiplexing
-* Divide time-axis of channel into slots(time slots), seperate to different users, the user can use all resource when is his time
+* Divide time-axis of tunnel into slots(time slots), seperate to different users, the user can use all resource when is his time
 ### **CDM**
 * Code Division Multiplexing
 * Use different encoding style so they won't affect each other
@@ -105,4 +105,8 @@ _Digitize usually do before transmission, can do something on signal, like: encr
 * Similar to packet switching but using the method "Store and Forward" on every intermediate switching node
     - When receive, store the message(combine all the small packets into message) and then send message in packets form(divide message into smaller packet and send)
 ![EX_of_Message_switching](Images/Note4.1.png)
-
+* Example of sending email from A to B
+    - Mark mail address on the message, then send
+    - A will divide message into packets and send to mail2 first
+    - mail2 will store(combine packets into message) and forward to mail1(if availale) in packets form
+    - mail1 will store and forward to B
