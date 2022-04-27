@@ -40,7 +40,7 @@
 * Ethernet channel
     - Combine multiple cable into 1 cable, to have more bandwidth
 * Loop network, have broadcast storm issue
-    - STP(spanning tree protocol) to solve this issue
+    - STP(spanning tree protocol) can solve this issue, when normal it is not a loop logically but when the main path paralyzed then the become a loop(the spare path connects to it)
 * WEP , WPA
     - WEP: Most easy to crack, only need to receive enough packets
     - WPA-PSK: Guess and crack, Brute Force Attack and Dictionary Attack
