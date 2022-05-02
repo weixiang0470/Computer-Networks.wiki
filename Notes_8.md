@@ -1,8 +1,8 @@
 # **Chap 7**
 ## **BEB**
 * Binary Exponential Backoff, is a algorithm for solve/avoid collision
-* If no one transferring then can count down _**time slot**_, if someone transferring then others have to freeze the count down process
 ![Notes8.1](Images/notes8.1.png)
+* If no one transferring then can count down _**time slot**_, if someone transferring then others have to freeze the count down process
 ## **IEEE 802.3 : Ethernet : CSMA/CD**
 * Carrier Sense Multiple Access / Collision Detection
 * Run BEB algorithm _**after collision**_
