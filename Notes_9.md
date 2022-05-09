@@ -35,7 +35,7 @@
     - _**SPD**_: 1 byte, mean preamble ended and start the layer 2
     - Des MAC: 6 bytes 
     - Source MAC: 6 bytes
-    - _**Length/Etype**_ : 2 bytes, if `0800` data = IP, if `0806` data = ARP, `0800` and `0806` both are hexadecimal. If `...<= 1518` is Length(a length), if `...>=1518` is Etype(a type)
+    - _**Length/Etype**_ : 2 bytes, if `0800` data = IP, if `0806` data = ARP, `0800` and `0806` both are hexadecimal. If `...<= 1518` is Length(a length), if `...>1518` is Etype(a type)
     - Data: 46~1500 bytes
     - FCD: 4 bytes
 
