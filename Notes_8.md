@@ -1,17 +1,36 @@
 # **Chap 7**
+
+## **Some Tips**
+* Data Link Layer
+    - LLC
+        - To have better quality service
+    - MAC
+        - CSMA/CA
+        - CSMA/CD
+* Standards for Ethernet
+    - Ethernet 2.0
+        - First/Original ethernet standard, by DIX(DEC-Intel-Xerox)
+    - 802.3
+        - Modify/Change from `Ethernet 2.0`, by IEEE
+* If specifications indicate _**Power over Ethernet**_ means can supply power and data transmission at the same time
+
 ## **BEB**
 * Binary Exponential Backoff, is a algorithm for solve/avoid collision
 ![Notes8.1](Images/notes8.1.png)
-* If no one transferring then can count down _**time slot**_, if someone transferring then others have to freeze the count down process
+* If no one transferring then can count down _**time slot**_(backoff value), if someone transferring then others have to freeze the count down 
+* If not lucky enough, 5 nodes can go to 1014 CW also~XD
 ## **IEEE 802.3 : Ethernet : CSMA/CD**
 * Carrier Sense Multiple Access / Collision Detection
 * Run BEB algorithm _**after collision**_
-    - Carrier Sense: Detect did the tunnel have data transferring? If got then cannot transfer, if not then can transfer
-    - Multiple Access: Everyone have the same priority, same permission
+    - Carrier Sense: Detect did the tunnel have data transferring? If got then cannot transfer, if not then can transfer. (check have nodes doing transmission?)
+    - Multiple Access: Everyone have the same priority, same permission, and same ability
     - Collision Dectection: Monitor when the transmission processing, if no collision happens then happy ending, if collision happens, it will stop the transmission and send a jamming signal to everyone(node)
 
 _**Collision: Happens when at least 2 or more users(nodes) want to transfer data**_
 ![notes8.2](Images/notes8.2.png)
+1. First situation is because 2 nodes do carrier sense at the same time, and both send data to the empty tunnel at the same time
+2. Second situation is because of _**Propagation Delay**_
+    - Transmission speed on Twisted pair cable is around _**2/3 of light speed**_
 
 ## **IEEE 802.11 : Wi-Fi : CSMA/CA**
 * Carrier Sense Multiple Access / Collision Avoidance
