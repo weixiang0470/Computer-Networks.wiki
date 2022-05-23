@@ -42,6 +42,29 @@
         - This can avoid _**Collision**_ and the _**Hidden Node**_ problem
 
     _**Hidden Node Problem:** Node_B connected to Node_A and Node_C, but Node_A and Node_C don't know each other(Not connected).In this situation Node_A is hidden node of Node_C, and also Node_C is hidden node of Node_A_
+
+### **Packet field**
+![notes10.2](Images/notes10.2.png)
+* Address
+    - 1: Beginning Router
+    - 2: Final Router
+    - 3: Current Sending Router
+    - 4: Current Receiving Router
+    - ![notes10.3](Images/notes10.3.jpg)
+* Type
+    - `00` : Management Frame
+    - `01` : Control Frame
+    - `10` : Data Frame
+    - `11` : Reserved
+* To Ds , From Ds
+    - ![notes10.4](Images/notes10.4.jpg)
+    - 10 : To Ds=1, From Ds=0
+    - 01 : To Ds=0, From Ds=1
+    - 00 => MS1 -> MS2
+    - 11 => Ds1 -> Ds2
+* 檢查嗎
+    - Use **CRC-32** to do data detection
+
 ### **Extra**
 * Beacon
     - Default beacon period is 0.1 seconds
