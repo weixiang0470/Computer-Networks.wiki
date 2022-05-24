@@ -30,6 +30,17 @@
     ![notes11.5](Images/notes11.5.jpg)
     - `192.168.1.0/24` make into 4 subnet
     ![notes11.4](Images/notes11.4.jpg)
+    - `140.10.0.0/16` make into 8subnet
+    ![notes11.6](Images/notes11.6.jpg)
+* Supernetting
+    - Rules:
+        1) Address have to be continuous, ex: `192.168.0.0 and 192.168.1.0`
+        2) Number of "subnet" wanted to supernetting have to be x power of 2 (x is 1~n), ex: 2 subnets, 4 subnets, 8 subnets....
+        3) The first "subnet" must be divisible by the number of "subnet". EX1: `192.168.2.0 and 192.168.3.0`, **2 is divisible by 2**. EX2: `192.168.1.0 , 192.168.2.0 , 192.168.3.0 , 192.168.4.0`, **1 is not divisible by 4**.
+    - Supernetting `192.168.0.0/24`,`192.168.1.0/24`,`192.168.2.0/24`,`192.168.3.0/24`
+    ![notes11.7](Images/notes11.7.jpg)
+    - Supernetting `140.10.0.0/18`,`140.10.64.0/18`
+    ![notes11.8](Images/notes11.8.jpg)
 * Extra
     - IGMP : Internet Group Message Protocol
     - MRouter : Router support Multicast function called MRouter
