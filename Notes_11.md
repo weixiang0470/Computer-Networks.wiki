@@ -41,6 +41,11 @@
     ![notes11.7](Images/notes11.7.jpg)
     - Supernetting `140.10.0.0/18`,`140.10.64.0/18`
     ![notes11.8](Images/notes11.8.jpg)
+* Example of Network address integration planning:
+    - From textbook (Introduction to Networking-6th edition), Pg 8-66 (Q17)
+    - ![Q17.1](../Computer-Networks.wiki/Images/Q17.1.png)
+    - ![Q17.2](../Computer-Networks.wiki/Images/Q17.2.png)
+
 * Extra
     - IGMP : Internet Group Message Protocol
     - MRouter : Router support Multicast function called MRouter
